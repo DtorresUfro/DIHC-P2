@@ -75,3 +75,22 @@ This mapping uses the four stages of the [existing Customer Journey Map](files/0
 **Supporting states:** [13 - Connection problem](files/06_mockups/v1/pantallas/13.svg) distinguishes saved information from a current update. [14 - Correct phone number](files/06_mockups/v1/pantallas/14.svg) explains the input error and preserves the entered information.
 
 **Key moment:** the journey highlights understanding the current stage of the case. Screens 01, 02 and 03 address this moment; screen 04 connects that information to the user's next preparation steps.
+
+## Design evolution
+
+The documented revisions up to the current wireframes are available in [Design Evolution (PDF)](files/06_mockups/v1/Design_Evolution.pdf). They cover combining the supplied sketches, adopting a consistent layout, clarifying wording, adding visual routes, correcting numbering and separating phone status from app controls. This record describes design feedback, not user-test results. High-fidelity evolution will be documented when that work exists.
+
+## Deliverable index
+
+| Deliverable | Files | Current status |
+| --- | --- | --- |
+| Problem, solution and scope | [Problem](#problem), [solution](#proposed-solution), [scope](#scope), [exclusions](#exclusions) | Documented in this README. |
+| Competitive benchmark | [Original comparison](files/01_benchmarking/Benchmarking.png), [PDF](files/01_benchmarking/Benchmarking.pdf), [evidence review and exploration guide](files/01_benchmarking/Benchmark_Review.pdf), [annotated MINSAL reference](files/01_benchmarking/Benchmark_Annotated_Capture.pdf) | Supplement identifies verified public references and limitations; original Eastern Health identity and Neuro Institute claims still need confirmation. |
+| Customer Journey | [Original map](files/02_customer_journey/User%20Journey.png), [PDF](files/02_customer_journey/Customer_Journey.pdf), [screen mapping](#customer-journey-and-screens) | Existing stages mapped to wireframes. In the original image, “Momento clave” means “Key moment”; the English stage names and mapping are recorded above. |
+| UX Personas | [English edition (PDF)](files/03_personas/UX_Personas_EN.pdf), [original sheets (PDF)](files/03_personas/UX_Personas_Original.pdf), [original images](files/03_personas/) | English edition translates the existing profiles. Original sheets are preserved. Supporting interview or research records must still be supplied by the team. |
+| Value Proposition Canvas | [Existing canvas](files/04_value_proposition/Value%20Proposition%20Canvas.png) | Deferred for later revision; not changed in this update. |
+| Paper sketches | [Sketch folder](files/05_wireframes/) | Upload deferred by the team. |
+| Wireframes | [Board PDF](files/06_mockups/v1/Mi_espera_mockups_v1.pdf), [editable SVG](files/06_mockups/v1/Mi_espera_mockups_v1.svg), [individual screens](files/06_mockups/v1/pantallas/), [overview](files/06_mockups/v1/Vista_general.png) | Current low-fidelity proposal. Interface language remains Spanish. |
+| Design evolution | [PDF](files/06_mockups/v1/Design_Evolution.pdf) | Documented through the wireframe stage. |
+| Figma | [Project design file](https://www.figma.com/design/ufEwiJe7lo2KOFiytYV5Qb/Proyecto-Dise%C3%B1o) | High-fidelity design and interactive prototype remain pending. |
+| AI Usage Log | Not uploaded in this update. | Deferred by the team. |

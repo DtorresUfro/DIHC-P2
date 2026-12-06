@@ -1,9 +1,10 @@
 # Mockups v1 - Mi espera
 
-Aplicación móvil de acompañamiento durante una espera quirúrgica prolongada.
+Mobile application to support patients during a prolonged surgical waiting period.
 
-- **Mi_espera_mockups_v1.pdf**: 16 páginas; tablero con flechas y 15 pantallas ampliadas en orden visual.
-- **Mi_espera_mockups_v1.svg**: tablero editable con las 15 pantallas y conexiones visuales.
-- **Vista_general.png**: vista general del diseño.
+- **Mi_espera_mockups_v1.pdf**: 16 pages; flow board and 15 enlarged screens in visual reading order.
+- **Mi_espera_mockups_v1.svg**: editable board with the 15 screens and visual connections.
+- **Vista_general.png**: design overview.
+- **pantallas/**: individual SVG screens.
 
-[Figma - Proyecto Diseño](https://www.figma.com/design/ufEwiJe7lo2KOFiytYV5Qb/Proyecto-Dise%C3%B1o?node-id=10-2)
+[Figma - Proyecto Diseno](https://www.figma.com/design/ufEwiJe7lo2KOFiytYV5Qb/Proyecto-Dise%C3%B1o?node-id=10-2)
