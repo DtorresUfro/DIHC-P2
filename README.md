@@ -2,6 +2,43 @@
 
 Mobile application to support patients during a prolonged surgical waiting period.
 
+## Problem
+
+Patients on surgical waiting lists may spend months or years without clear information about the stage of their case, the reasons for postponement or the requirements they need to prepare. This uncertainty can lead to repeated calls, unnecessary trips to the hospital and disengagement from the process.
+
+The proposal focuses on patients waiting for surgery and authorized caregivers who support them. Older adults, people with limited mobility and patients travelling from rural communities face additional barriers when an in-person visit is their main way of obtaining information. Hospital staff also receive repeated enquiries about the same process.
+
+## Proposed solution
+
+A mobile application that brings together information provided by the hospital about the surgical waiting process. Patients and authorized caregivers can check the current stage, the reason for waiting when available, the latest update and pending or confirmed preparation requirements. They can also review notices, maintain contact details and request administrative guidance.
+
+The intended value is to reduce uncertainty and unnecessary enquiries or travel by making the process understandable and the next steps visible. The application communicates the process without promising an exact surgery date or a fixed position in the queue.
+
+## Scope
+
+The proposal is limited to one main flow and two secondary flows. Access is restricted to the patient or a caregiver with prior authorization. The institution remains responsible for case updates and the clinical review of requirements.
+
+| Flow | User goal | Included actions | Related screens |
+| --- | --- | --- | --- |
+| **Main: check the surgical process and preparation** | Understand the current situation and what needs to be ready. | Select a case, review its stage, waiting reason when available and latest update, then inspect pending or confirmed requirements and their next steps. | 01 Home, 02 My case, 03 Current stage, 04 My preparation, 08 Pending requirement. |
+| **Secondary 1: review notices and maintain contact details** | Follow relevant changes and remain reachable by the hospital. | Read notices and their details; review and edit the contact phone number and email; choose email notices; receive confirmation of saved changes. | 09 Notices, 10 Notice detail, 11 Profile, 12 Edit contact, 14 Correct phone number, 15 Changes saved. |
+| **Secondary 2: obtain guidance** | Resolve administrative questions about the waiting process. | Read frequently asked questions, send a question about the process and receive confirmation that it was submitted. | 07 Help, 06 Send a question, 05 Question received. |
+
+Connection problems and input errors are supporting states within these flows, rather than additional functional flows. Screen 13 explains connection failure and identifies the last saved information; screen 14 supports correcting a phone number.
+
+The main flow addresses the central need of understanding the case and preparing for the next step. The secondary flows support continuity of communication and clarification without expanding the proposal into a clinical management system.
+
+## Exclusions
+
+| Excluded function | Reason |
+| --- | --- |
+| Scheduling, booking or rescheduling surgery | Surgical scheduling depends on institutional resources and clinical decisions; this application only communicates the process. |
+| Promising an exact surgery date, a fixed queue position or a real-time ranking | The proposal cannot guarantee these values, and clinical prioritization may change. It instead shows the stage, reported waiting reason and latest update. |
+| Changing clinical priority or deciding eligibility for surgery | These decisions remain the responsibility of the healthcare team. |
+| A complete electronic health record, test-result viewer or clinical document repository | These would substantially expand the scope and the handling of clinical information. The proposal shows requirement status and guidance rather than a full clinical record. |
+| Diagnosing symptoms, assessing urgency or providing treatment advice | The guidance flow is administrative and does not replace a clinical consultation or emergency care. |
+| Managing other patients' cases or updating institutional waiting lists | The mobile proposal is intended for patients and authorized caregivers. Staff administration and institutional integrations are outside this design scope. |
+
 ## Team and roles
 
 | Team member | Role | Responsibilities |
@@ -17,7 +54,7 @@ The table below connects the existing deliverables to the five planes of UX Elem
 | Plane | Design question | Existing deliverables | Contribution to this project |
 | --- | --- | --- | --- |
 | **Strategy** | Why is the application needed, and who is it for? | [UX Personas](files/03_personas/), [Customer Journey Map](files/02_customer_journey/User%20Journey.png), [Value Proposition Canvas](files/04_value_proposition/Value%20Proposition%20Canvas.png) | Describe patients, caregivers and hospital staff, their needs and barriers. Frame the value of reducing uncertainty and unnecessary trips during the surgical wait. |
-| **Scope** | What information and functions should the application provide? | [Competitive Benchmark](files/01_benchmarking/Benchmarking.png), [Value Proposition Canvas](files/04_value_proposition/Value%20Proposition%20Canvas.png), [Interface proposal](files/06_mockups/v1/Mi_espera_mockups_v1.pdf) | Inform the proposed case-status information, preparation requirements, notices, contact details and help. A written definition of one main flow, up to two secondary flows and exclusions remains to be completed. |
+| **Scope** | What information and functions should the application provide? | [Competitive Benchmark](files/01_benchmarking/Benchmarking.png), [Value Proposition Canvas](files/04_value_proposition/Value%20Proposition%20Canvas.png), [Interface proposal](files/06_mockups/v1/Mi_espera_mockups_v1.pdf) | Inform the proposed case-status information, preparation requirements, notices, contact details and help. The [Scope](#scope) defines one main flow and two secondary flows; [Exclusions](#exclusions) explains the boundaries. |
 | **Structure** | How are information and user actions organized? | [Customer Journey Map](files/02_customer_journey/User%20Journey.png), [Visual navigation flow](files/06_mockups/v1/Mi_espera_mockups_v1.svg) | Connect the stages of checking a case, preparing requirements and following updates to the proposed screens. Arrows describe intended routes; they are not interactive prototype connections. |
 | **Skeleton** | Where are information, navigation and controls placed? | [Wireframe board](files/06_mockups/v1/Mi_espera_mockups_v1.pdf), [Individual screens](files/06_mockups/v1/pantallas/) | Define the placement and hierarchy of headings, cards, forms, primary actions and bottom navigation. The current proposal uses a shared mobile layout. |
 | **Surface** | How will the finished interface look? | [Current visual reference](files/06_mockups/v1/Vista_general.png) | The existing monochrome proposal provides a preliminary reference for visual consistency. Final high-fidelity typography, colors, icons and component styling are still pending. |
