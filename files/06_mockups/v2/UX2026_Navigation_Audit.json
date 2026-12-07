@@ -1,6 +1,9 @@
 {
   "review_date": "2026-12-06",
-  "screen_count": 44,
+  "screen_count": 45,
+  "baseline_check_count": 97,
+  "followup_check_count": 18,
+  "recorded_check_count": 115,
   "tested_actions": [
     [
       "ACC-00",
@@ -488,6 +491,98 @@
       "AVI-04"
     ]
   ],
+  "followup_checks": [
+    [
+      "INI-01",
+      "bottom Mi caso",
+      "CAS-01"
+    ],
+    [
+      "CAS-01",
+      "bottom Avisos",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "bottom Ayuda",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Perfil",
+      "CON-01"
+    ],
+    [
+      "CON-01",
+      "bottom Mi caso",
+      "CAS-01"
+    ],
+    [
+      "CON-01",
+      "Encabezado volver",
+      "INI-01"
+    ],
+    [
+      "INI-01",
+      "bottom Avisos",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "Perfil",
+      "CON-01"
+    ],
+    [
+      "CON-01",
+      "bottom Avisos",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "Cómo funcionan los avisos",
+      "CON-05"
+    ],
+    [
+      "CON-05",
+      "bottom Mi caso",
+      "CAS-01"
+    ],
+    [
+      "CON-06",
+      "Cómo funcionan los avisos",
+      "CON-07"
+    ],
+    [
+      "CON-07",
+      "Ver mis contactos",
+      "CON-06"
+    ],
+    [
+      "CON-07",
+      "Encabezado volver",
+      "CON-06"
+    ],
+    [
+      "CON-07",
+      "Perfil",
+      "CON-06"
+    ],
+    [
+      "CON-07",
+      "Escape",
+      "CON-06"
+    ],
+    [
+      "AYU-02",
+      "Ocultar respuesta",
+      "AYU-01"
+    ],
+    [
+      "CON-07",
+      "bottom Mi caso",
+      "CAS-01"
+    ]
+  ],
   "routes": [
     {
       "source": "ACC-00",
@@ -667,12 +762,6 @@
       "source": "CON-04",
       "action": "Volver a mi perfil",
       "target": "CON-06",
-      "status": "Tested"
-    },
-    {
-      "source": "CON-06",
-      "action": "Cómo funcionan los avisos",
-      "target": "CON-05",
       "status": "Tested"
     },
     {
@@ -1030,6 +1119,54 @@
       "status": "Tested"
     },
     {
+      "source": "CON-01",
+      "action": "Encabezado volver",
+      "target": "INI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-01",
+      "action": "Cómo funcionan los avisos",
+      "target": "CON-05",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-06",
+      "action": "Cómo funcionan los avisos",
+      "target": "CON-07",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-07",
+      "action": "Ver mis contactos",
+      "target": "CON-06",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-07",
+      "action": "Encabezado volver",
+      "target": "CON-06",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-07",
+      "action": "Escape",
+      "target": "CON-06",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-02",
+      "action": "Ocultar respuesta",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-07",
+      "action": "Perfil",
+      "target": "CON-06",
+      "status": "Tested"
+    },
+    {
       "source": "ACC-01",
       "action": "Credenciales inválidas",
       "target": "ACC-E01",
@@ -1078,5 +1215,10 @@
       "status": "Scenario only"
     }
   ],
-  "scope": "Figma simulation only; fixed demonstration inputs; no live authentication, delivery, validation or persistence."
+  "figma_map_node_id": "50:2916",
+  "historical_findings": {
+    "F01": "The previous CON-06 > CON-05 route returned to the initial profile. It was replaced by a scoped updated-state route through CON-07.",
+    "F02": "The AYU-02 “Ocultar respuesta” text previously had no action; it now returns to AYU-01."
+  },
+  "scope": "Figma simulation only; fixed demonstration inputs; no live authentication, delivery, validation or persistent storage."
 }
