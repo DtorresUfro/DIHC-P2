@@ -1,0 +1,1082 @@
+{
+  "review_date": "2026-12-06",
+  "screen_count": 44,
+  "tested_actions": [
+    [
+      "ACC-00",
+      "tap RUT / demonstration data",
+      "ACC-01"
+    ],
+    [
+      "ACC-01",
+      "Ingresar",
+      "INI-01"
+    ],
+    [
+      "ACC-01",
+      "eye icon",
+      "password visibility toggle"
+    ],
+    [
+      "ACC-00",
+      "Olvidé mi contraseña",
+      "REC-01"
+    ],
+    [
+      "REC-01",
+      "Solicitar instrucciones",
+      "REC-02"
+    ],
+    [
+      "REC-02",
+      "Volver",
+      "REC-01"
+    ],
+    [
+      "REC-02",
+      "Comprobar token",
+      "REC-03"
+    ],
+    [
+      "REC-03",
+      "eye icons",
+      "two independent visibility toggles"
+    ],
+    [
+      "REC-03",
+      "Guardar contraseña",
+      "REC-04"
+    ],
+    [
+      "REC-04",
+      "Volver a ingresar",
+      "ACC-01"
+    ],
+    [
+      "ACC-01",
+      "Continuar con ClaveÚnica",
+      "EXT-CU"
+    ],
+    [
+      "EXT-CU",
+      "Simular cancelación o error",
+      "ACC-CU"
+    ],
+    [
+      "ACC-CU",
+      "Usar contraseña de Mi espera",
+      "ACC-01"
+    ],
+    [
+      "ACC-CU",
+      "Intentar con ClaveÚnica",
+      "EXT-CU"
+    ],
+    [
+      "EXT-CU",
+      "Simular acceso correcto",
+      "INI-01"
+    ],
+    [
+      "ACC-E01",
+      "Corregir e ingresar",
+      "ACC-01"
+    ],
+    [
+      "REC-E01",
+      "Corregir token",
+      "REC-02"
+    ],
+    [
+      "REC-E02",
+      "Corregir contraseña",
+      "REC-03"
+    ],
+    [
+      "INI-01",
+      "bottom Mi caso",
+      "CAS-01"
+    ],
+    [
+      "CAS-01",
+      "Ver mi caso",
+      "CAS-02"
+    ],
+    [
+      "CAS-02",
+      "Revisar mi preparación",
+      "PRE-01"
+    ],
+    [
+      "PRE-01",
+      "Revisión de antecedentes",
+      "PRE-03"
+    ],
+    [
+      "PRE-03",
+      "Volver a mi preparación",
+      "PRE-01"
+    ],
+    [
+      "PRE-01",
+      "Confirmados (1)",
+      "PRE-02"
+    ],
+    [
+      "PRE-02",
+      "Solicitud registrada",
+      "PRE-04"
+    ],
+    [
+      "PRE-04",
+      "Volver a confirmados",
+      "PRE-02"
+    ],
+    [
+      "PRE-02",
+      "Pendientes (2)",
+      "PRE-01"
+    ],
+    [
+      "PRE-01",
+      "Datos de contacto",
+      "PRE-05"
+    ],
+    [
+      "PRE-05",
+      "Revisar mis contactos",
+      "CON-01"
+    ],
+    [
+      "CON-01",
+      "Editar contacto",
+      "CON-02"
+    ],
+    [
+      "CON-02",
+      "Cancelar",
+      "CON-01"
+    ],
+    [
+      "CON-02",
+      "Guardar cambios",
+      "CON-04"
+    ],
+    [
+      "CON-04",
+      "Volver a mi perfil",
+      "CON-06"
+    ],
+    [
+      "CON-06",
+      "Cómo funcionan los avisos",
+      "CON-05"
+    ],
+    [
+      "CON-05",
+      "Ver mis contactos",
+      "CON-01"
+    ],
+    [
+      "CON-03",
+      "Corregir teléfono",
+      "CON-02"
+    ],
+    [
+      "ERR-01",
+      "Reintentar",
+      "CAS-01"
+    ],
+    [
+      "CAS-03",
+      "Revisar mi preparación",
+      "PRE-01"
+    ],
+    [
+      "CAS-00",
+      "Volver a consultar",
+      "CAS-01"
+    ],
+    [
+      "PRE-00",
+      "Volver a mi caso",
+      "CAS-02"
+    ],
+    [
+      "CAS-02",
+      "bottom Ayuda",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Pregunta confirmado",
+      "AYU-02"
+    ],
+    [
+      "AYU-02",
+      "Ver otras preguntas",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Pregunta fecha",
+      "AYU-04"
+    ],
+    [
+      "AYU-04",
+      "Ocultar respuesta",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Pregunta hospital",
+      "AYU-05"
+    ],
+    [
+      "AYU-05",
+      "Contactar al hospital",
+      "AYU-03"
+    ],
+    [
+      "AYU-03",
+      "Enviar correo",
+      "EXT-MAIL"
+    ],
+    [
+      "EXT-MAIL",
+      "Volver a Mi espera",
+      "AYU-03"
+    ],
+    [
+      "AYU-03",
+      "Avisos",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "Aviso general",
+      "AVI-02"
+    ],
+    [
+      "AVI-02",
+      "Ver mi preparación",
+      "PRE-01"
+    ],
+    [
+      "EXT-EMAIL",
+      "Abrir Mi espera",
+      "AVI-02"
+    ],
+    [
+      "AVI-02",
+      "Volver a avisos",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "Cómo funcionan los avisos",
+      "CON-05"
+    ],
+    [
+      "CON-05",
+      "Contactar al hospital",
+      "AYU-03"
+    ],
+    [
+      "EXT-SMS",
+      "Abrir Mi espera",
+      "AVI-03"
+    ],
+    [
+      "AVI-03",
+      "Ver mi caso",
+      "CAS-LISTO"
+    ],
+    [
+      "CAS-LISTO",
+      "Leer el aviso",
+      "AVI-03"
+    ],
+    [
+      "AVI-03",
+      "Revisar mis contactos",
+      "CON-01"
+    ],
+    [
+      "EXT-WA",
+      "Abrir Mi espera",
+      "AVI-04"
+    ],
+    [
+      "AVI-04",
+      "Ver mi caso",
+      "CAS-URG"
+    ],
+    [
+      "CAS-URG",
+      "Orientación administrativa",
+      "AYU-03"
+    ],
+    [
+      "AYU-03",
+      "Encabezado volver",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Perfil",
+      "CON-01"
+    ],
+    [
+      "CON-01",
+      "Encabezado volver",
+      "INI-01"
+    ],
+    [
+      "INI-01",
+      "Un aviso del hospital",
+      "AVI-01"
+    ],
+    [
+      "AVI-01",
+      "Inicio",
+      "INI-01"
+    ],
+    [
+      "INI-01",
+      "Revisar mi preparación",
+      "PRE-01"
+    ],
+    [
+      "PRE-03",
+      "Enviar correo al hospital",
+      "EXT-MAIL"
+    ],
+    [
+      "EXT-MAIL",
+      "Volver a Mi espera (desde requisito)",
+      "PRE-03"
+    ],
+    [
+      "PRE-05",
+      "Volver a mi preparación",
+      "PRE-01"
+    ],
+    [
+      "ERR-01",
+      "Ir a Ayuda",
+      "AYU-01"
+    ],
+    [
+      "CAS-03",
+      "Consultar orientación",
+      "AYU-03"
+    ],
+    [
+      "CAS-00",
+      "Consultar orientación",
+      "AYU-01"
+    ],
+    [
+      "PRE-00",
+      "Consultar orientación",
+      "AYU-03"
+    ],
+    [
+      "REC-E01",
+      "Volver al acceso",
+      "ACC-01"
+    ],
+    [
+      "CON-03",
+      "Cancelar",
+      "CON-01"
+    ],
+    [
+      "ACC-E01",
+      "Olvidé mi contraseña",
+      "REC-01"
+    ],
+    [
+      "REC-01",
+      "Volver a ingresar",
+      "ACC-01"
+    ],
+    [
+      "ACC-E01",
+      "Continuar con ClaveÚnica",
+      "EXT-CU"
+    ],
+    [
+      "INI-01",
+      "Ver mi caso",
+      "CAS-02"
+    ],
+    [
+      "CAS-01",
+      "¿Tienes una duda?",
+      "AYU-01"
+    ],
+    [
+      "AYU-02",
+      "Flecha cerrar respuesta",
+      "AYU-01"
+    ],
+    [
+      "AYU-01",
+      "Contactar al hospital",
+      "AYU-03"
+    ],
+    [
+      "AYU-02",
+      "Contactar al hospital",
+      "AYU-03"
+    ],
+    [
+      "AYU-04",
+      "Ver otras preguntas",
+      "AYU-01"
+    ],
+    [
+      "AYU-04",
+      "Contactar al hospital",
+      "AYU-03"
+    ],
+    [
+      "AYU-05",
+      "Ver otras preguntas",
+      "AYU-01"
+    ],
+    [
+      "AYU-05",
+      "Cerrar respuesta",
+      "AYU-01"
+    ],
+    [
+      "CON-01",
+      "Cómo funcionan los avisos",
+      "CON-05"
+    ],
+    [
+      "CON-06",
+      "Editar contacto",
+      "CON-02"
+    ],
+    [
+      "ACC-00",
+      "Continuar con ClaveÚnica",
+      "EXT-CU"
+    ],
+    [
+      "ACC-01",
+      "Olvidé mi contraseña",
+      "REC-01"
+    ],
+    [
+      "CAS-LISTO",
+      "Revisar mis contactos",
+      "CON-01"
+    ],
+    [
+      "AVI-04",
+      "Solicitar orientación",
+      "AYU-03"
+    ],
+    [
+      "CAS-URG",
+      "Leer el aviso",
+      "AVI-04"
+    ]
+  ],
+  "routes": [
+    {
+      "source": "ACC-00",
+      "action": "Tocar RUT (datos de demostración)",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-01",
+      "action": "Ingresar",
+      "target": "INI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-00",
+      "action": "Olvidé mi contraseña",
+      "target": "REC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-01",
+      "action": "Solicitar instrucciones",
+      "target": "REC-02",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-02",
+      "action": "Volver",
+      "target": "REC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-02",
+      "action": "Comprobar token",
+      "target": "REC-03",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-03",
+      "action": "Guardar contraseña",
+      "target": "REC-04",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-04",
+      "action": "Volver a ingresar",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-01",
+      "action": "Continuar con ClaveÚnica",
+      "target": "EXT-CU",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-CU",
+      "action": "Simular cancelación o error",
+      "target": "ACC-CU",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-CU",
+      "action": "Usar contraseña de Mi espera",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-CU",
+      "action": "Intentar con ClaveÚnica",
+      "target": "EXT-CU",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-CU",
+      "action": "Simular acceso correcto",
+      "target": "INI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-E01",
+      "action": "Corregir e ingresar",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-E01",
+      "action": "Corregir token",
+      "target": "REC-02",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-E02",
+      "action": "Corregir contraseña",
+      "target": "REC-03",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-01",
+      "action": "Ver mi caso",
+      "target": "CAS-02",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-02",
+      "action": "Revisar mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-01",
+      "action": "Revisión de antecedentes",
+      "target": "PRE-03",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-03",
+      "action": "Volver a mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-01",
+      "action": "Confirmados (1)",
+      "target": "PRE-02",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-02",
+      "action": "Solicitud registrada",
+      "target": "PRE-04",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-04",
+      "action": "Volver a confirmados",
+      "target": "PRE-02",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-02",
+      "action": "Pendientes (2)",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-01",
+      "action": "Datos de contacto",
+      "target": "PRE-05",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-05",
+      "action": "Revisar mis contactos",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-01",
+      "action": "Editar contacto",
+      "target": "CON-02",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-02",
+      "action": "Cancelar",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-02",
+      "action": "Guardar cambios",
+      "target": "CON-04",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-04",
+      "action": "Volver a mi perfil",
+      "target": "CON-06",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-06",
+      "action": "Cómo funcionan los avisos",
+      "target": "CON-05",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-05",
+      "action": "Ver mis contactos",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-03",
+      "action": "Corregir teléfono",
+      "target": "CON-02",
+      "status": "Tested"
+    },
+    {
+      "source": "ERR-01",
+      "action": "Reintentar",
+      "target": "CAS-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-03",
+      "action": "Revisar mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-00",
+      "action": "Volver a consultar",
+      "target": "CAS-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-00",
+      "action": "Volver a mi caso",
+      "target": "CAS-02",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-01",
+      "action": "Pregunta confirmado",
+      "target": "AYU-02",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-02",
+      "action": "Ver otras preguntas",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-01",
+      "action": "Pregunta fecha",
+      "target": "AYU-04",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-04",
+      "action": "Ocultar respuesta",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-01",
+      "action": "Pregunta hospital",
+      "target": "AYU-05",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-05",
+      "action": "Contactar al hospital",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-03",
+      "action": "Enviar correo",
+      "target": "EXT-MAIL",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-MAIL",
+      "action": "Volver a Mi espera",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-01",
+      "action": "Aviso general",
+      "target": "AVI-02",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-02",
+      "action": "Ver mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-EMAIL",
+      "action": "Abrir Mi espera",
+      "target": "AVI-02",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-02",
+      "action": "Volver a avisos",
+      "target": "AVI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-01",
+      "action": "Cómo funcionan los avisos",
+      "target": "CON-05",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-05",
+      "action": "Contactar al hospital",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-SMS",
+      "action": "Abrir Mi espera",
+      "target": "AVI-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-03",
+      "action": "Ver mi caso",
+      "target": "CAS-LISTO",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-LISTO",
+      "action": "Leer el aviso",
+      "target": "AVI-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-03",
+      "action": "Revisar mis contactos",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-WA",
+      "action": "Abrir Mi espera",
+      "target": "AVI-04",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-04",
+      "action": "Ver mi caso",
+      "target": "CAS-URG",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-URG",
+      "action": "Orientación administrativa",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-03",
+      "action": "Encabezado volver",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-01",
+      "action": "Encabezado volver",
+      "target": "INI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "INI-01",
+      "action": "Un aviso del hospital",
+      "target": "AVI-01",
+      "status": "Tested"
+    },
+    {
+      "source": "INI-01",
+      "action": "Revisar mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-03",
+      "action": "Enviar correo al hospital",
+      "target": "EXT-MAIL",
+      "status": "Tested"
+    },
+    {
+      "source": "EXT-MAIL",
+      "action": "Volver a Mi espera (desde requisito)",
+      "target": "PRE-03",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-05",
+      "action": "Volver a mi preparación",
+      "target": "PRE-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ERR-01",
+      "action": "Ir a Ayuda",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-03",
+      "action": "Consultar orientación",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-00",
+      "action": "Consultar orientación",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "PRE-00",
+      "action": "Consultar orientación",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-E01",
+      "action": "Volver al acceso",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-03",
+      "action": "Cancelar",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-E01",
+      "action": "Olvidé mi contraseña",
+      "target": "REC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "REC-01",
+      "action": "Volver a ingresar",
+      "target": "ACC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-E01",
+      "action": "Continuar con ClaveÚnica",
+      "target": "EXT-CU",
+      "status": "Tested"
+    },
+    {
+      "source": "INI-01",
+      "action": "Ver mi caso",
+      "target": "CAS-02",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-01",
+      "action": "¿Tienes una duda?",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-02",
+      "action": "Flecha cerrar respuesta",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-01",
+      "action": "Contactar al hospital",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-02",
+      "action": "Contactar al hospital",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-04",
+      "action": "Ver otras preguntas",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-04",
+      "action": "Contactar al hospital",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-05",
+      "action": "Ver otras preguntas",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AYU-05",
+      "action": "Cerrar respuesta",
+      "target": "AYU-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-01",
+      "action": "Cómo funcionan los avisos",
+      "target": "CON-05",
+      "status": "Tested"
+    },
+    {
+      "source": "CON-06",
+      "action": "Editar contacto",
+      "target": "CON-02",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-00",
+      "action": "Continuar con ClaveÚnica",
+      "target": "EXT-CU",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-01",
+      "action": "Olvidé mi contraseña",
+      "target": "REC-01",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-LISTO",
+      "action": "Revisar mis contactos",
+      "target": "CON-01",
+      "status": "Tested"
+    },
+    {
+      "source": "AVI-04",
+      "action": "Solicitar orientación",
+      "target": "AYU-03",
+      "status": "Tested"
+    },
+    {
+      "source": "CAS-URG",
+      "action": "Leer el aviso",
+      "target": "AVI-04",
+      "status": "Tested"
+    },
+    {
+      "source": "ACC-01",
+      "action": "Credenciales inválidas",
+      "target": "ACC-E01",
+      "status": "Scenario only"
+    },
+    {
+      "source": "REC-02",
+      "action": "Token inválido / no disponible",
+      "target": "REC-E01",
+      "status": "Scenario only"
+    },
+    {
+      "source": "REC-03",
+      "action": "Confirmación distinta",
+      "target": "REC-E02",
+      "status": "Scenario only"
+    },
+    {
+      "source": "CON-02",
+      "action": "Teléfono inválido",
+      "target": "CON-03",
+      "status": "Scenario only"
+    },
+    {
+      "source": "CAS-01",
+      "action": "No hay datos del caso",
+      "target": "CAS-00",
+      "status": "Scenario only"
+    },
+    {
+      "source": "CAS-02",
+      "action": "Hospital no informó motivo",
+      "target": "CAS-03",
+      "status": "Scenario only"
+    },
+    {
+      "source": "PRE-01",
+      "action": "No hay requisitos informados",
+      "target": "PRE-00",
+      "status": "Scenario only"
+    },
+    {
+      "source": "CAS-01",
+      "action": "No se pudo conectar",
+      "target": "ERR-01",
+      "status": "Scenario only"
+    }
+  ],
+  "scope": "Figma simulation only; fixed demonstration inputs; no live authentication, delivery, validation or persistence."
+}
