@@ -78,7 +78,7 @@ This mapping uses the four stages of the [existing Customer Journey Map](files/0
 
 ## Design evolution
 
-The documented revisions up to the current wireframes are available in [Design Evolution (PDF)](files/06_mockups/v1/Design_Evolution.pdf). They cover combining the supplied sketches, adopting a consistent layout, clarifying wording, adding visual routes, correcting numbering and separating phone status from app controls. This record describes design feedback, not user-test results. High-fidelity evolution will be documented when that work exists.
+The evolution from paper sketches through the monochrome wireframes to the current UX2026 high-fidelity proposal is documented in [Design Evolution to HD (PDF)](files/06_mockups/v2/UX2026_Design_Evolution.pdf). It compares the shared layout, hospital confirmation of requirements, external email guidance, access and notification channels, with reasons for the changes. The [earlier wireframe evolution record](files/06_mockups/v1/Design_Evolution.pdf) is preserved as history. These records describe design decisions, not user-test results.
 
 ## Deliverable index
 
@@ -91,6 +91,7 @@ The documented revisions up to the current wireframes are available in [Design E
 | Value Proposition Canvas | [Existing canvas](files/04_value_proposition/Value%20Proposition%20Canvas.png) | Deferred for later revision; not changed in this update. |
 | Paper sketches | [Teaching assistant activity](files/05_wireframes/sketchs/actividad_con_ayudante/), [October 7 intermediate assessment](files/05_wireframes/sketchs/evaluacion_intermedia_07_octubre/) | Original sketches digitized as PDFs, organized by activity. |
 | Wireframes | [Board PDF](files/06_mockups/v1/Mi_espera_mockups_v1.pdf), [editable SVG](files/06_mockups/v1/Mi_espera_mockups_v1.svg), [individual screens](files/06_mockups/v1/pantallas/), [overview](files/06_mockups/v1/Vista_general.png) | Current low-fidelity proposal. Interface language remains Spanish. |
-| Design evolution | [PDF](files/06_mockups/v1/Design_Evolution.pdf) | Documented through the wireframe stage. |
-| Figma | [UX2026 design file](https://www.figma.com/design/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=6-60), [interactive prototype](https://www.figma.com/proto/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=8-187&page-id=6%3A60&starting-point-node-id=8%3A2&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1) | High-fidelity screens and interactive flows are available in UX2026. Final review and PDF exports remain pending. |
+| High-fidelity interfaces and navigation | [44 HD snapshots (PDF)](files/06_mockups/v2/UX2026_HD_Interfaces.pdf), [navigation guide (PDF)](files/06_mockups/v2/UX2026_Navigation_Flows.pdf), [export index](files/06_mockups/v2/) | Current UX2026 exports; scrolling and interactive behavior are available in the prototype. |
+| Design evolution | [Evolution to HD (PDF)](files/06_mockups/v2/UX2026_Design_Evolution.pdf), [earlier record](files/06_mockups/v1/Design_Evolution.pdf) | Documented from the paper activity through the current HD proposal. |
+| Figma | [UX2026 design file](https://www.figma.com/design/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=6-60), [interactive prototype](https://www.figma.com/proto/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=8-187&page-id=6%3A60&starting-point-node-id=8%3A2&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1) | High-fidelity screens and interactive flows are available in UX2026. PDF exports are linked above; final review remains pending. |
 | AI Usage Log | Not uploaded in this update. | Deferred by the team. |
