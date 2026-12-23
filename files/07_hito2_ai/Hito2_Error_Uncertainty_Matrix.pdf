@@ -1,0 +1,85 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 5218 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 54.0 746.0 Tm (AI Error and Uncertainty Matrix) Tj ET
+BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 726.0 Tm (Hito 2 | My case follow-up design) Tj ET
+BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 704.0 Tm (Purpose. Identify how unreliable case data or an unsupported AI summary could affect a patient or) Tj ET
+BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 691.8 Tm (caregiver, and define the visible response in UX2026. Screen references describe design evidence.) Tj ET
+BT /F1 8.8 Tf 0 g 1 0 0 1 54.0 675.6 Tm (Assessment scope. Potential user costs are design judgments. They have not been measured in user) Tj ET
+BT /F1 8.8 Tf 0 g 1 0 0 1 54.0 664.2 Tm (testing or validated with live hospital data.) Tj ET
+BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 643.8 Tm (01. Missing or outdated waiting-time data) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 627.6 Tm (Error / uncertainty) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 616.1 Tm (The hospital has not supplied a recent, approved range for this service and case stage, or the) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 604.5 Tm (available range is too old to rely on.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 589.9 Tm (Potential user cost) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 578.4 Tm (A person may plan around a false expectation, make repeated calls or trips, or postpone considering) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 566.8 Tm (another option.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 552.2 Tm (Design response and screens) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 540.7 Tm (Do not display a numeric estimate. Explain that a reliable range is unavailable, keep the official) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 529.1 Tm (case stage and update date visible, and offer the official contact route. CAS-09 and CAS-02.) Tj ET
+BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 505.5 Tm (02. Conflicting or incomplete case information) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 489.3 Tm (Error / uncertainty) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 477.8 Tm (The case stage, referral date, or source fields are missing or disagree, so a summary or range) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 466.2 Tm (could be wrong.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 451.6 Tm (Potential user cost) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 440.1 Tm (The person may misunderstand the case timeline or prepare for the wrong next step.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 425.5 Tm (Design response and screens) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 414.0 Tm (Withhold the range until the source is resolved. Show the available official fields and their) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 402.4 Tm (update date. Offer the correction route for the stage or referral date, with the hospital) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 390.8 Tm (responsible for confirmation. CAS-06 and CAS-08.) Tj ET
+BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 367.2 Tm (03. Unsupported or misleading AI explanation) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 351.0 Tm (Error / uncertainty) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 339.5 Tm (A generated summary invents a reason for waiting, omits an important qualification, or makes the) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 327.9 Tm (estimate sound like a confirmed surgery date or clinical priority.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 313.3 Tm (Potential user cost) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 301.8 Tm (False reassurance or an inaccurate interpretation could affect planning and trust in the hospital) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 290.2 Tm (information.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 275.6 Tm (Design response and screens) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 264.1 Tm (Use only approved case fields. Show the source and update date, avoid inferred causes or priority,) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 252.5 Tm (and omit details that cannot be supported. CAS-02 and CAS-06. CAS-10 shows feedback categories;) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 240.9 Tm (selections are not currently recorded.) Tj ET
+BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 217.3 Tm (04. Official urgent status conflicts with a routine estimate) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 201.1 Tm (Error / uncertainty) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 189.6 Tm (The case is marked urgent by the hospital, but a routine waiting range could obscure that status.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 175.0 Tm (Potential user cost) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 163.5 Tm (The person could delay contacting the hospital about a time-sensitive case.) Tj ET
+BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 148.9 Tm (Design response and screens) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 137.4 Tm (Keep the hospital-confirmed urgent status visible, suppress a routine estimate when it conflicts,) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 125.8 Tm (and direct the person to the official urgent-care contact route. The system does not infer urgency) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 114.2 Tm (from symptoms. CAS-02 and CAS-05.) Tj ET
+BT /F1 8.8 Tf 0 g 1 0 0 1 54.0 89.6 Tm (Decision rule. When approved data is missing, stale, or contradictory, the safer response is to) Tj ET
+BT /F1 8.8 Tf 0 g 1 0 0 1 54.0 78.2 Tm (omit the estimate, preserve the official status, and route the person to the hospital.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 54.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000005589 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5725
+%%EOF
