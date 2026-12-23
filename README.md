@@ -104,8 +104,8 @@ The evolution from paper sketches through the monochrome wireframes to the curre
 
 ## Hito 2 AI proposal and self-audit
 
-- [AI functionality proposal (Spanish PDF)](files/07_hito2_ai/Hito2_02_Funcionalidad_IA.pdf)
-- [18-guideline self-audit (Spanish PDF)](files/07_hito2_ai/Hito2_03_Autoevaluacion_18_Guias.pdf)
+- [AI functionality proposal (English PDF)](files/07_hito2_ai/Hito2_02_Funcionalidad_IA.pdf)
+- [18-guideline self-audit (English PDF)](files/07_hito2_ai/Hito2_03_Autoevaluacion_18_Guias.pdf)
 
 The audit reflects the current Figma design. Validation with hospital data and representative users remains pending.
 
