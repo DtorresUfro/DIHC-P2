@@ -13,87 +13,110 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 5168 >>
+<< /Length 3561 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (AI Case Follow-up Summary) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Proposed AI Functionality) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (1. User need and design evidence) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Persona. Marta Morales is 55 and cares for her father in Temuco. He has been waiting for) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (surgery for more than 14 months. Marta does not know the stage of his case, why it was) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 662.0 Tm (postponed, or which documents to prepare. Repeated trips and unanswered questions add cost) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 649.0 Tm (and anxiety. Marta is a project proto-persona and represents a design hypothesis, not a) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 636.0 Tm (validated biography.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 619.0 Tm (Customer Journey. The clearest opportunity appears in \223Status Inquiry\224 and \223Wait Tracking\224,) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 606.0 Tm (with a related need in \223Preparation for Surgery\224. These stages show uncertainty about case) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 593.0 Tm (status, repeated calls, and a need to know what to prepare. A waiting-time range could also) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 580.0 Tm (help a family plan when a long delay leads them to consider other options.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 558.0 Tm (2. Proposed AI functionality) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 540.0 Tm (AI case follow-up summary. From \223My case\224, the patient requests a plain-language summary) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 527.0 Tm (with the latest official case stage and its update date, the available reason for waiting,) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 514.0 Tm (pending preparation requirements, and an estimated waiting-time range, only when reliable,) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 501.0 Tm (recent, hospital-approved data is available.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 484.0 Tm (The range must come from hospital-approved aggregate waiting-time data relevant to the) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 471.0 Tm (service and case stage. AI explains the range in everyday language and displays its source) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 458.0 Tm (and update date. The language model does not invent figures or infer clinical priority.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 441.0 Tm (If data is missing, outdated, or insufficient, the feature says it cannot provide a reliable) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 428.0 Tm (estimate and directs the person to an official hospital contact channel.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 406.0 Tm (3. Simple interaction flow) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 388.0 Tm (1. Open \223My case\224.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 373.0 Tm (2. Request the case follow-up summary.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 358.0 Tm (3. Review the official stage, any available range, its source and date, and the next) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 345.0 Tm (preparation step.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 330.0 Tm (4. Close the summary or open the hospital's official contact channel if the information is) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 317.0 Tm (unclear or the case is urgent.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 302.0 Tm (Illustrative example, not based on project data. \223Recent information suggests a general) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 289.0 Tm (waiting range of 8 to 10 months for this service. This is not a scheduled date. The hospital) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 276.0 Tm (updated the information on [date].\224 If no reliable source is available, no range is shown.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 254.0 Tm (4. Why AI is useful) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 236.0 Tm (Case updates may change and appear in several official fields. AI can turn them into a) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 223.0 Tm (short, contextual explanation and connect the waiting range to the current case stage. A) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 210.0 Tm (static FAQ cannot summarize an individual case. The numerical range still depends on) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 197.0 Tm (validated hospital data, while AI is used for grounded explanation and summarization.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 175.0 Tm (5. Safety and scope) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 157.0 Tm (The feature supports understanding and planning. It does not diagnose, recommend treatment,) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 144.0 Tm (promise a surgery date, guarantee a queue position, infer urgency from symptoms, or) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 131.0 Tm (recommend switching to private care. If the hospital has marked a case as urgent, that) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 118.0 Tm (official status remains visible and links to the hospital's official urgent-care contact) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 105.0 Tm (route. Optional case-update notifications require the person's choice.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 1) Tj ET
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (AI Case Follow-up Summary and Assistant) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Proposed AI functionality | Updated 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (1. User need and design evidence) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 674.8 Tm (The project proto-persona and Customer Journey identify uncertainty about the current case stage, waiting) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 663.1 Tm (reason, preparation requirements, and long delays. A contextual summary may help a patient understand the latest) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 651.4 Tm (official information and plan the next administrative step. The persona is a design hypothesis, not a validated) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 639.7 Tm (biography, and the proposal has not been tested with users.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 623.0 Tm (2. One proposed functionality: an AI assistant for the case summary) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 605.8 Tm (The AI assistant is the on-demand interface for the proposed AI case follow-up summary. The patient uses it to) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 594.1 Tm (request and understand a summary of their own case. The assistant is part of this single functionality. It is) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 582.4 Tm (not a separate general-purpose chatbot, clinical adviser, or hospital messaging service.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 567.7 Tm (The assistant may summarize only approved, available case fields: the official stage, reported waiting reason,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 556.0 Tm (latest hospital update, and pending or confirmed preparation information. It may clarify the meaning of a field) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 544.3 Tm (already shown, using plain language grounded in those same fields. It must decline unsupported questions and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 532.6 Tm (offer the official hospital contact route when an answer requires a human or unavailable information.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 515.9 Tm (3. How the patient consults the summary) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 498.7 Tm (- Open My case and choose the entry labelled "Ask the AI assistant for my case summary".) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 485.5 Tm (- The assistant returns one structured summary card with the official stage, latest update date, reported reason) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 474.3 Tm (and relevant preparation items.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 461.1 Tm (- If reliable and recent hospital-approved aggregate data exists for the relevant service and stage, include a) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 449.9 Tm (general waiting-time range with its source and update date.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 436.7 Tm (- The patient may request a short clarification about a displayed field, refresh the summary, or close/pause the) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 425.5 Tm (optional summary. Refreshing does not change the hospital record.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 412.3 Tm (- If a field is missing, stale, or contradictory, explain the limitation, omit the numeric estimate, preserve the) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 401.1 Tm (last official status when available, and show the hospital contact route.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | AI functionality proposal) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (1) Tj ET
 endstream
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
 endobj
 7 0 obj
-<< /Length 888 >>
+<< /Length 4832 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (AI Case Follow-up Summary) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Proposed AI Functionality) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (Proposal status) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (This document describes a Hito 2 design proposal. Current project materials do not implement) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (an AI model or connect to real hospital waiting-time data.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 653.0 Tm (Project sources) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 635.0 Tm (Person_UX_2 \227 Marta Morales. User Journey \227 Status Inquiry, Preparation for Surgery, and) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 622.0 Tm (Wait Tracking. Project materials describe the personas as hypothetical design profiles.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 2) Tj ET
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (AI Case Follow-up Summary and Assistant \(continued\)) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Proposed AI functionality | Updated 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (4. Example of the bounded assistant interaction) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 674.8 Tm (Patient) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 662.0 Tm (Please summarize my case.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 648.7 Tm (AI assistant) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 635.9 Tm (Based on hospital information last updated [date], your reported stage is [stage]. [Preparation item] is) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 624.6 Tm ([pending/confirmed]. A general waiting range for this service and stage is [approved range]. Source:) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 613.3 Tm ([hospital-approved source]. This is an aggregate reference, not your personal remaining time or a confirmed) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 602.0 Tm (surgery date.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 585.7 Tm (Patient) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 572.9 Tm (Does that tell me when my surgery will happen?) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 559.6 Tm (AI assistant) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 546.8 Tm (No. The range cannot predict your individual surgery date. For a case-specific update, contact [official) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 535.5 Tm (hospital channel].) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 519.2 Tm (Illustrative wording only. Bracketed fields are placeholders and are not project data. If no approved,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 507.5 Tm (sufficiently recent range is available, the assistant must not show a number.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 490.8 Tm (5. Data, estimate and uncertainty rules) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 473.6 Tm (- Use the current case's official fields plus hospital-approved aggregate waiting data relevant to its service) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 462.4 Tm (and stage. Show source and update date beside the range.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 449.2 Tm (- Never subtract elapsed waiting time from an aggregate range to produce an individual countdown. Do not infer) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 438.0 Tm (clinical priority, a cause of delay, or an appointment date.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 424.8 Tm (- Suppress the estimate if the data is missing, outdated, contradictory or insufficient. Keep an official urgent) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 413.6 Tm (status visible and route the patient to the hospital's urgent contact path.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 398.4 Tm (6. Autonomy and safety boundaries) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 381.2 Tm (The assistant acts only after the patient requests a summary or clarification. It does not change case records,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 369.5 Tm (send messages, enable notifications, or contact the hospital on its own. The patient must opt in to updates and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 357.8 Tm (tap any external contact link. The assistant never diagnoses, advises treatment, assesses urgency from symptoms,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 346.1 Tm (guarantees a queue position, promises a surgery date, or recommends switching to private care.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 329.4 Tm (7. Figma evidence and required alignment) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 312.2 Tm (CAS-02, CAS-06, CAS-07 and CAS-09 provide design evidence for the summary, estimate factors, optional control) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 300.5 Tm (and unavailable-data state. The current Figma does not yet show the explicit assistant entry and the assistant) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 288.8 Tm (response state described above. Add and review those states before claiming that the assistant interface is) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 277.1 Tm (present in the prototype. The current 8-10 month range minus six months waited, shown as 2-4 months remaining,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 265.4 Tm (must also be removed because it reads as an individual forecast.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 248.7 Tm (Status) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 231.5 Tm (This is an AI-assisted design proposal. No AI model, hospital data connection, or user-tested outcome is) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 219.8 Tm (claimed. The interaction and wording require team review, Figma alignment, and formative user evaluation before) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 208.1 Tm (being described as validated.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | AI functionality proposal) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
 endobj
+9 0 obj
+<< /Title (AI Case Follow-up Summary and Assistant) /Producer (DIHC-P2 Hito 2) >>
+endobj
 xref
-0 9
+0 10
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
 0000000127 00000 n 
 0000000224 00000 n 
 0000000326 00000 n 
-0000005545 00000 n 
-0000005681 00000 n 
-0000006619 00000 n 
+0000003938 00000 n 
+0000004074 00000 n 
+0000008957 00000 n 
+0000009093 00000 n 
 trailer
-<< /Size 9 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
 startxref
-6755
+9190
 %%EOF

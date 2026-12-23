@@ -13,70 +13,63 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 5152 >>
+<< /Length 4005 >>
 stream
-BT /F2 16.0 Tf 0 g 1 0 0 1 54.0 746.0 Tm (AI Autonomy Contract) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 726.0 Tm (Hito 2 | My case follow-up design) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 704.0 Tm (Purpose. Define which actions the proposed case follow-up feature may take, which actions require) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 691.8 Tm (the person's choice, and which actions remain outside its authority. The patient owns the case; the) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 54.0 679.6 Tm (hospital owns official case updates and clinical decisions.) Tj ET
-BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 661.4 Tm (1. May do on its own within a user-requested summary) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 645.2 Tm (Allowed actions) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 633.7 Tm (Summarize the latest official case stage, reported waiting reason and preparation information when) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 622.1 Tm (those fields are available. Show the source and update date. Omit an estimate when its data is) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 610.5 Tm (missing, stale, or insufficient.) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 595.9 Tm (Reason) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 584.4 Tm (The person has requested information about their own case. Displaying a grounded summary has no) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 572.8 Tm (external side effect and can be reviewed or dismissed. Because a wrong range could affect planning,) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 561.2 Tm (the system must not fill data gaps with a guess. CAS-02, CAS-06 and CAS-09.) Tj ET
-BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 544.6 Tm (2. May update and notify within the current screen) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 528.4 Tm (Allowed actions) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 516.9 Tm (After the person requests or refreshes the summary, show any available official update and its) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 505.3 Tm (date. Make a changed range visible in the current case view. Do not send a background notification) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 493.7 Tm (by default.) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 479.1 Tm (Reason) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 467.6 Tm (An inline update is visible and can be compared with the previous information. It has lower privacy) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 456.0 Tm (and attention costs than an unsolicited alert. CAS-02 and CAS-07.) Tj ET
-BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 439.4 Tm (3. Must ask for permission) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 423.2 Tm (Actions requiring a choice) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 411.7 Tm (Ask the person to opt in before enabling case-update notifications. Open an external hospital) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 400.1 Tm (contact channel only after the person taps its link. Never send an email or message automatically.) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 385.5 Tm (Reason) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 374.0 Tm (Notifications affect attention and may reveal case-related information on a device. Leaving the app) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 362.4 Tm (hands control to an external service. Both actions are harder to reverse than showing information) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 350.8 Tm (on the current screen. CAS-05 and CAS-07.) Tj ET
-BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 334.2 Tm (4. Must never do) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 318.0 Tm (Diagnose symptoms, recommend treatment, infer urgency or clinical priority, promise a surgery date) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 305.8 Tm (or queue position, change hospital records, act on another person's case, recommend switching to) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 293.6 Tm (private care, or contact the hospital and share personal information without the person's) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 281.4 Tm (deliberate action.) Tj ET
-BT /F2 8.5 Tf 0 g 1 0 0 1 54.0 266.2 Tm (Reason) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 254.7 Tm (These actions could cause serious harm, exceed the feature's administrative purpose, or create) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 243.1 Tm (changes that the person cannot readily undo. Clinical decisions and official case changes remain) Tj ET
-BT /F1 9.1 Tf 0 g 1 0 0 1 62.0 231.5 Tm (with the hospital and its healthcare team.) Tj ET
-BT /F2 10.4 Tf 0 g 1 0 0 1 54.0 214.9 Tm (Fallback when the system is uncertain) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 198.7 Tm (If the source is absent, outdated, or contradictory, do not provide a waiting range. Keep the) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 186.5 Tm (official status and update date visible when available, explain the limitation, and provide the) Tj ET
-BT /F1 9.2 Tf 0 g 1 0 0 1 62.0 174.3 Tm (official contact route. A human hospital decision takes precedence over any generated explanation.) Tj ET
-BT /F1 8.5 Tf 0 g 1 0 0 1 54.0 159.1 Tm (Design references. CAS-02, CAS-05, CAS-06, CAS-07, CAS-08 and CAS-09. These references identify) Tj ET
-BT /F1 8.5 Tf 0 g 1 0 0 1 54.0 148.1 Tm (proposed interface behavior; they do not claim an implemented AI service or user-tested outcomes.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 54.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 1) Tj ET
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (AI Assistant Autonomy Contract) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | My case follow-up summary | Updated 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Purpose and interface) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 674.8 Tm (The AI assistant is the on-demand interface through which a patient requests and clarifies the proposed case) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 663.1 Tm (follow-up summary. It is limited to the patient's own case and approved information. The patient owns the case;) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 651.4 Tm (the hospital owns official case updates and clinical decisions.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 634.7 Tm (May do after a user request) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 617.5 Tm (- Summarize the latest official case stage, reported waiting reason and preparation information when the fields) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 606.3 Tm (are available.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 593.1 Tm (- Show a hospital-approved aggregate waiting range only when it is recent and relevant to the service and stage.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 581.9 Tm (Display its source and update date.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 568.7 Tm (- Explain a field already shown in the summary using plain language grounded in that field. Decline unsupported) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 557.5 Tm (questions and direct the person to the official hospital channel when needed.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 544.3 Tm (- Omit a range when data is missing, stale, contradictory or insufficient. Never calculate personal months) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 533.1 Tm (remaining by subtracting elapsed time from an aggregate range.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 517.9 Tm (May update in the current screen) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 500.7 Tm (After the patient requests or refreshes the summary, show the available official update and its date. Make a) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 489.0 Tm (changed range visible in the current case view. Do not send a background notification by default.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 472.3 Tm (Must ask permission) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 455.1 Tm (- Ask the person to opt in before enabling case-update notifications.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 441.9 Tm (- Open an external hospital contact channel only after the person taps its link. Never send an email or message) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 430.7 Tm (automatically.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 415.5 Tm (Must never do) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 398.3 Tm (Diagnose symptoms, recommend treatment, infer urgency or clinical priority, promise a surgery date or queue) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 386.6 Tm (position, change hospital records, act on another person's case, recommend switching to private care, or contact) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 374.9 Tm (the hospital and share personal information without the person's deliberate action.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 358.2 Tm (Fallback and Figma status) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 341.0 Tm (When a source is absent, outdated or contradictory, the assistant provides no waiting range. It keeps the) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 329.3 Tm (official status and update date visible when available, explains the limitation and offers the official contact) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 317.6 Tm (route. Existing Figma screens show parts of the summary feature, but do not yet show the assistant entry and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 305.9 Tm (response state. These are proposed interaction states, not an implemented service or user-tested result.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | AI assistant autonomy contract) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (1) Tj ET
 endstream
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
 endobj
+7 0 obj
+<< /Title (AI Assistant Autonomy Contract) /Producer (DIHC-P2 Hito 2) >>
+endobj
 xref
-0 7
+0 8
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
 0000000121 00000 n 
 0000000218 00000 n 
 0000000320 00000 n 
-0000005523 00000 n 
+0000004376 00000 n 
+0000004512 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-5659
+4600
 %%EOF
