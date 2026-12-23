@@ -101,3 +101,11 @@ The evolution from paper sketches through the monochrome wireframes to the curre
 | Design evolution | [Evolution to HD (PDF)](files/06_mockups/v2/UX2026_Design_Evolution.pdf), [earlier record](files/06_mockups/v1/Design_Evolution.pdf) | Documented from the paper activity through the current HD proposal. |
 | Figma | [UX2026 design file](https://www.figma.com/design/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=6-60), [interactive prototype](https://www.figma.com/proto/INBm7BXRX21PXHa4WCbINh/UX2026?node-id=8-187&page-id=6%3A60&starting-point-node-id=8%3A2&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1) | High-fidelity screens and interactive flows are available in UX2026. The detailed map is on `04 · Flujos`. The [review](files/06_mockups/v2/UX2026_Prototype_Review.pdf) records 115 checks; F01/F02 are corrected and retested. |
 | AI Usage Log | [English PDF](files/07_ai_usage/AI_Usage_Log.pdf) | Tools, instruction summaries, attribution, decisions and pending items documented. |
+
+## Hito 2 AI proposal and self-audit
+
+- [AI functionality proposal (Spanish PDF)](files/07_hito2_ai/Hito2_02_Funcionalidad_IA.pdf)
+- [18-guideline self-audit (Spanish PDF)](files/07_hito2_ai/Hito2_03_Autoevaluacion_18_Guias.pdf)
+
+The audit reflects the current Figma design. Validation with hospital data and representative users remains pending.
+
