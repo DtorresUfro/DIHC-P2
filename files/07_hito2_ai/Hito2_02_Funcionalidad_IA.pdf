@@ -1,0 +1,104 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4947 >>
+stream
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Resumen inteligente del seguimiento del caso) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Propuesta de funcionalidad de IA) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (1. Necesidad de la persona y evidencia de dise\361o) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Persona. Marta Morales tiene 55 a\361os y cuida a su padre en Temuco. \311l lleva m\341s de 14 meses) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (esperando una cirug\355a. Marta no sabe en qu\351 etapa est\341 el caso, por qu\351 se posterg\363 ni qu\351) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 662.0 Tm (documentos debe preparar. Los viajes repetidos y la falta de respuestas aumentan el costo y) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 649.0 Tm (la ansiedad. Marta es una proto-persona del proyecto y representa una hip\363tesis de dise\361o,) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 636.0 Tm (no una biograf\355a validada.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 619.0 Tm (Customer Journey. La oportunidad m\341s clara aparece en \223Status Inquiry\224 y \223Wait Tracking\224,) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 606.0 Tm (con una necesidad relacionada en \223Preparation for Surgery\224. Estas etapas muestran) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 593.0 Tm (incertidumbre sobre el estado del caso, llamadas repetidas y la necesidad de saber qu\351) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 580.0 Tm (preparar. Un rango de espera tambi\351n podr\355a ayudar a una familia a planificar cuando una) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 567.0 Tm (demora extensa la lleva a considerar otras opciones.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 545.0 Tm (2. Funcionalidad de IA propuesta) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 527.0 Tm (Resumen inteligente del caso. Desde \223Mi caso\224, el paciente solicita un resumen en lenguaje) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 514.0 Tm (sencillo con la etapa oficial m\341s reciente y su fecha de actualizaci\363n, el motivo de espera) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 501.0 Tm (disponible, los requisitos de preparaci\363n pendientes y un rango estimado de espera, solo) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 488.0 Tm (cuando existan datos hospitalarios confiables, recientes y aprobados.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 471.0 Tm (El rango debe provenir de datos agregados de espera aprobados por el hospital y pertinentes) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 458.0 Tm (al servicio y a la etapa del caso. La IA explica el rango en espa\361ol cotidiano y muestra su) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 445.0 Tm (fuente y fecha de actualizaci\363n. El modelo de lenguaje no inventa cifras ni infiere la) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 432.0 Tm (prioridad cl\355nica.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 415.0 Tm (Si faltan datos, est\341n desactualizados o son insuficientes, la funci\363n indica que no puede) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 402.0 Tm (entregar una estimaci\363n confiable y dirige a la persona al canal oficial del hospital.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 380.0 Tm (3. Flujo de interacci\363n) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 362.0 Tm (1. Abrir \223Mi caso\224.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 347.0 Tm (2. Solicitar el resumen de seguimiento.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 332.0 Tm (3. Revisar la etapa oficial, el rango disponible, la fuente, la fecha y el pr\363ximo paso de) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 319.0 Tm (preparaci\363n.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 304.0 Tm (4. Cerrar el resumen o abrir el canal oficial del hospital si la informaci\363n no est\341 clara o) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 64.0 291.0 Tm (el caso es urgente.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 276.0 Tm (Ejemplo ilustrativo. \223La informaci\363n reciente sugiere un rango general de espera de 8 a 10) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 263.0 Tm (meses para este servicio. No corresponde a una fecha programada. El hospital actualiz\363 la) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 250.0 Tm (informaci\363n el [fecha]\224. Si no existe una fuente confiable, no se muestra un rango.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 228.0 Tm (4. Por qu\351 resulta \372til la IA) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 210.0 Tm (Las actualizaciones del caso pueden cambiar y aparecer en distintos campos oficiales. La IA) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 197.0 Tm (puede convertirlas en una explicaci\363n breve y contextual, y relacionar el rango de espera) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 184.0 Tm (con la etapa actual. Una secci\363n est\341tica de preguntas frecuentes no puede resumir el caso) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 171.0 Tm (particular. El rango num\351rico sigue dependiendo de datos hospitalarios validados. La IA se) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 158.0 Tm (usa para explicar y resumir informaci\363n respaldada.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1876 >>
+stream
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Resumen inteligente del seguimiento del caso) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Propuesta de funcionalidad de IA) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (5. Seguridad y alcance) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (La funci\363n apoya la comprensi\363n y la planificaci\363n. No diagnostica, no recomienda) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (tratamientos, no promete una fecha de cirug\355a, no garantiza una posici\363n en la lista, no) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 662.0 Tm (infiere urgencia a partir de s\355ntomas y no recomienda cambiarse al sistema privado. Si el) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 649.0 Tm (hospital ya marc\363 el caso como urgente, ese estado oficial debe quedar visible y enlazar al) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 636.0 Tm (canal oficial de atenci\363n urgente. Las notificaciones opcionales de cambios del caso) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 623.0 Tm (requieren la elecci\363n de la persona.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Estado de la propuesta) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 583.0 Tm (El dise\361o describe una propuesta de Hito 2. Los materiales actuales del proyecto no) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 570.0 Tm (implementan un modelo de IA ni se conectan a datos reales de espera hospitalaria.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 548.0 Tm (Fuentes del proyecto) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 530.0 Tm (Person_UX_2 \227 Marta Morales. User Journey \227 Status Inquiry, Preparation for Surgery y Wait) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 517.0 Tm (Tracking. Los materiales del proyecto describen las personas como perfiles de dise\361o) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 504.0 Tm (hipot\351ticos.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000005324 00000 n 
+0000005460 00000 n 
+0000007387 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7523
+%%EOF
