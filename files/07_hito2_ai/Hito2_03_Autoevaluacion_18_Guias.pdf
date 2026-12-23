@@ -13,162 +13,158 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 3669 >>
+<< /Length 3563 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Autoevaluaci\363n de las 18 gu\355as de interacci\363n humano-IA) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Evidencia de dise\361o en Figma) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (Alcance) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Esta revisi\363n eval\372a las pantallas y enlaces del flujo \223Mi caso\224, estimaci\363n, ajustes,) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (correcci\363n y feedback. Los estados se asignan seg\372n la evidencia visible en el dise\361o. La) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 662.0 Tm (revisi\363n no acredita una implementaci\363n de IA, datos hospitalarios reales ni pruebas con) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 649.0 Tm (usuarios.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 627.0 Tm (Resultado) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 609.0 Tm (Cumple: 14. Parcial: 3. No cumple: 0. No aplica: 1.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 587.0 Tm (01. Aclarar qu\351 puede hacer el sistema) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 569.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 552.0 Tm (Evidencia. CAS-06 explica el uso de datos de cola y derivaci\363n. CAS-02 presenta etapa, rango) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 539.0 Tm (y fecha de actualizaci\363n.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 522.0 Tm (Pendiente. Validar con el hospital qu\351 campos puede resumir y qu\351 fuentes son oficiales.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 500.0 Tm (02. Aclarar qu\351 tan bien puede hacerlo) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 482.0 Tm (Estado: Parcial) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 465.0 Tm (Evidencia. CAS-02 y CAS-06 muestran el rango 8\22610 meses y aclaran que no es una fecha de) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 452.0 Tm (cita. CAS-09 retira el rango ante datos faltantes o antiguos.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 435.0 Tm (Pendiente. Medir precisi\363n y calibraci\363n con datos autorizados y explicar el margen de) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 423.0 Tm (error.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 401.0 Tm (03. Ajustar el momento del servicio al contexto) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 383.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 366.0 Tm (Evidencia. El seguimiento se consulta desde Mi caso. CAS-07 presenta el uso como opcional y) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 353.0 Tm (permite apagar el resumen.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 336.0 Tm (Pendiente. Probar el momento de acceso y definir cu\341ndo aparecer\355an avisos de cambios.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 314.0 Tm (04. Mostrar informaci\363n relevante al contexto) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 296.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 279.0 Tm (Evidencia. CAS-02 re\372ne etapa, rango y actualizaci\363n. CAS-06 relaciona el rango con la cola) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 266.0 Tm (y la fecha de derivaci\363n.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 249.0 Tm (Pendiente. Validar suficiencia de datos por etapa, especialidad y situaci\363n.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 227.0 Tm (05. Respetar normas sociales pertinentes) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 209.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 192.0 Tm (Evidencia. CAS-05 compara opciones p\372blica y privada sin asegurar disponibilidad. CAS-02) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 179.0 Tm (orienta al canal de atenci\363n ante urgencia.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 162.0 Tm (Pendiente. Revisar tono, comprensi\363n y pertinencia con pacientes y personas cuidadoras.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 1) Tj ET
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Human-AI Interaction Self-Audit: 18 Guidelines) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Figma design evidence) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (Scope) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (This review evaluates the screens and links for the My case flow, estimate, settings,) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 675.0 Tm (correction, and feedback. Statuses reflect visible design evidence. This review does not) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 662.0 Tm (demonstrate an implemented AI system, real hospital data, or user testing.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 640.0 Tm (Result) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 622.0 Tm (Meets: 14. Partial: 3. Does not meet: 0. Not applicable: 1.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 600.0 Tm (01. Clarify what the system can do) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 582.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 565.0 Tm (Evidence. CAS-06 explains the use of queue and referral data. CAS-02 presents the stage,) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 552.0 Tm (range, and update date.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 535.0 Tm (Pending. Validate with the hospital which fields the system can summarize and which sources) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 523.0 Tm (are official.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 501.0 Tm (02. Clarify how well the system can do what it can do) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 483.0 Tm (Status: Partial) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 466.0 Tm (Evidence. CAS-02 and CAS-06 show the 8-10 month range and clarify that it is not an) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 453.0 Tm (appointment date. CAS-09 removes the range when data is missing or outdated.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 436.0 Tm (Pending. Measure accuracy and calibration with authorized data and explain the margin of) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 424.0 Tm (error.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 402.0 Tm (03. Time services based on context) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 384.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 367.0 Tm (Evidence. The follow-up is accessed from My case. CAS-07 presents its use as optional and) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 354.0 Tm (lets the person turn off the summary.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 337.0 Tm (Pending. Test when people need access and define when update notices would appear.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 315.0 Tm (04. Show contextually relevant information) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 297.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 280.0 Tm (Evidence. CAS-02 brings together the stage, range, and update date. CAS-06 relates the range) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 267.0 Tm (to the queue and referral date.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 250.0 Tm (Pending. Validate whether the data is sufficient for each stage, specialty, and situation.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 228.0 Tm (05. Match relevant social norms) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 210.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 193.0 Tm (Evidence. CAS-05 compares public and private options without promising availability. CAS-02) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 180.0 Tm (directs urgent cases to the official contact channel.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 163.0 Tm (Pending. Review tone, comprehension, and relevance with patients and caregivers.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 1) Tj ET
 endstream
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
 endobj
 7 0 obj
-<< /Length 2440 >>
+<< /Length 2356 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Autoevaluaci\363n de las 18 gu\355as de interacci\363n humano-IA) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Evidencia de dise\361o en Figma) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (06. Mitigar sesgos sociales) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Estado: Parcial) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidencia. CAS-05 permite comparar las alternativas, pero no eval\372a si el rango de espera) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (funciona de forma equitativa para distintos grupos.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pendiente. Revisar cobertura y errores por territorio, edad, discapacidad, especialidad y) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 629.0 Tm (acceso digital.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 607.0 Tm (07. Facilitar la invocaci\363n) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 589.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 572.0 Tm (Evidencia. El recorrido permite abrir opciones de espera y desde CAS-07 entrar a CAS-10. Se) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 559.0 Tm (prob\363 el retorno CAS-10 ? CAS-07.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 542.0 Tm (Pendiente. Probar descubrimiento y accesibilidad del punto de entrada con usuarios.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 520.0 Tm (08. Facilitar el descarte o cierre) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 502.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 485.0 Tm (Evidencia. CAS-07 permite apagar el resumen. CAS-09 muestra el estado pausado y mantiene) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 472.0 Tm (activo el seguimiento del caso.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 455.0 Tm (Pendiente. Verificar persistencia del control y que no oculte la informaci\363n oficial.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 433.0 Tm (09. Facilitar correcciones) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 415.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 398.0 Tm (Evidencia. CAS-08 propone corregir etapa de cola y fecha de derivaci\363n, sin cambiar) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 385.0 Tm (diagn\363stico ni prioridad cl\355nica.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 368.0 Tm (Pendiente. Definir validaci\363n y derivaci\363n al canal oficial. La pantalla no modifica) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 356.0 Tm (registros hospitalarios.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 2) Tj ET
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Human-AI Interaction Self-Audit: 18 Guidelines) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Figma design evidence) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (06. Mitigate social biases) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Status: Partial) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidence. CAS-05 allows people to compare alternatives, but the design does not evaluate) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (whether the waiting range works equitably across groups.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pending. Review data coverage and errors by location, age, disability, specialty, and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 629.0 Tm (digital access.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 607.0 Tm (07. Support efficient invocation) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 589.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 572.0 Tm (Evidence. The flow opens waiting options and links from CAS-07 to CAS-10. The CAS-10 to) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 559.0 Tm (CAS-07 return was tested.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 542.0 Tm (Pending. Test how easily people discover and access the entry point.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 520.0 Tm (08. Support efficient dismissal) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 502.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 485.0 Tm (Evidence. CAS-07 lets the person turn off the summary. CAS-09 shows the paused state while) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 472.0 Tm (keeping case follow-up active.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 455.0 Tm (Pending. Verify that the control persists and does not hide official information.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 433.0 Tm (09. Support efficient correction) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 415.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 398.0 Tm (Evidence. CAS-08 proposes correcting the queue stage and referral date without changing) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 385.0 Tm (diagnosis or clinical priority.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 368.0 Tm (Pending. Define validation and referral to the official channel. The screen does not change) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 356.0 Tm (hospital records.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
 endobj
 9 0 obj
-<< /Length 1927 >>
+<< /Length 1751 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Autoevaluaci\363n de las 18 gu\355as de interacci\363n humano-IA) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Evidencia de dise\361o en Figma) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (10. Limitar el servicio ante incertidumbre) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidencia. CAS-09 omite la estimaci\363n si faltan datos o est\341n desactualizados, y mantiene) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (visible el estado oficial.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pendiente. Validar umbrales de antig\374edad y suficiencia de datos con el hospital.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 619.0 Tm (11. Explicar por qu\351 actu\363 as\355) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 584.0 Tm (Evidencia. CAS-06 presenta factores de entrada y rango. CAS-02 muestra el estado y la fecha) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 571.0 Tm (de actualizaci\363n.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 554.0 Tm (Pendiente. A\361adir la fuente institucional concreta y probar la comprensi\363n de la) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 542.0 Tm (explicaci\363n.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 520.0 Tm (12. Recordar interacciones recientes) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 502.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 485.0 Tm (Evidencia. CAS-07 conserva como referencia la estimaci\363n vista recientemente, dando) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 472.0 Tm (continuidad al seguimiento del caso.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 455.0 Tm (Pendiente. Definir el plazo de conservaci\363n y c\363mo se borra esta referencia antes de una) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 443.0 Tm (implementaci\363n.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 3) Tj ET
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Human-AI Interaction Self-Audit: 18 Guidelines) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Figma design evidence) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (10. Scope services when in doubt) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidence. CAS-09 omits the estimate when data is missing or outdated and keeps the official) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (status visible.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pending. Validate data-age and sufficiency thresholds with the hospital.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 619.0 Tm (11. Make clear why the system did what it did) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 584.0 Tm (Evidence. CAS-06 presents input factors and the range. CAS-02 shows the status and update) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 571.0 Tm (date.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 554.0 Tm (Pending. Add the specific institutional source and test whether people understand the) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 542.0 Tm (explanation.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 520.0 Tm (12. Remember recent interactions) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 502.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 485.0 Tm (Evidence. CAS-07 keeps the recently viewed estimate as a reference, supporting continuity in) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 472.0 Tm (case follow-up.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 455.0 Tm (Pending. Define the retention period and how the reference is deleted before implementation.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 3) Tj ET
 endstream
 endobj
 10 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
 endobj
 11 0 obj
-<< /Length 1760 >>
+<< /Length 1708 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Autoevaluaci\363n de las 18 gu\355as de interacci\363n humano-IA) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Evidencia de dise\361o en Figma) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (13. Aprender del comportamiento) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Estado: No aplica) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidencia. La propuesta no personaliza rangos a partir de clics o conducta. El rango se) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (plantea con datos agregados autorizados.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pendiente. Mantener esta exclusi\363n y evitar inferencias de preferencias o urgencia.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 619.0 Tm (14. Actualizar y adaptarse con cautela) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 584.0 Tm (Evidencia. CAS-07 compara rango anterior y actual, y muestra fecha de actualizaci\363n.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 567.0 Tm (Pendiente. Definir fuente, frecuencia y c\363mo informar variaciones relevantes.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 545.0 Tm (15. Permitir feedback granular) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 527.0 Tm (Estado: Parcial) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 510.0 Tm (Evidencia. CAS-10 ofrece categor\355as sobre rango, redacci\363n y opciones. El bot\363n vuelve a) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 497.0 Tm (CAS-07.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 480.0 Tm (Pendiente. Las casillas son visuales y no registran selecciones. Definir recepci\363n y) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 468.0 Tm (revisi\363n del feedback.) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 4) Tj ET
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Human-AI Interaction Self-Audit: 18 Guidelines) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Figma design evidence) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (13. Learn from user behavior) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Status: Not applicable) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidence. The proposal does not personalize ranges based on clicks or behavior. The range is) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (based on authorized aggregate data.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pending. Keep this exclusion and avoid inferring preferences or urgency.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 619.0 Tm (14. Update and adapt cautiously) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 584.0 Tm (Evidence. CAS-07 compares the previous and current ranges and shows the update date.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 567.0 Tm (Pending. Define the source, update frequency, and how relevant changes are communicated.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 545.0 Tm (15. Encourage granular feedback) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 527.0 Tm (Status: Partial) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 510.0 Tm (Evidence. CAS-10 offers categories about the range, wording, and options. Its button returns) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 497.0 Tm (to CAS-07.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 480.0 Tm (Pending. The checkboxes are visual and do not record selections. Define how feedback is) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 468.0 Tm (received and reviewed.) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 4) Tj ET
 endstream
 endobj
 12 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
 endobj
 13 0 obj
-<< /Length 2219 >>
+<< /Length 2034 >>
 stream
-BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Autoevaluaci\363n de las 18 gu\355as de interacci\363n humano-IA) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Evidencia de dise\361o en Figma) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (16. Comunicar consecuencias) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidencia. CAS-02 aclara que el rango no es fecha confirmada y muestra orientaci\363n urgente.) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (CAS-05 pide confirmar disponibilidad y cobertura.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pendiente. Aclarar consecuencias antes de alertas opcionales o decisiones basadas en el) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 629.0 Tm (rango.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 607.0 Tm (17. Ofrecer controles globales) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 589.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 572.0 Tm (Evidencia. CAS-07 presenta el resumen como apagado por defecto y ofrece desactivarlo. CAS-09) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 559.0 Tm (muestra el estado pausado.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 542.0 Tm (Pendiente. Probar alcance del control en todas las pantallas y definir gesti\363n de datos) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 530.0 Tm (asociados.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 508.0 Tm (18. Avisar sobre cambios) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 490.0 Tm (Estado: Cumple) Tj ET
-BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 473.0 Tm (Evidencia. CAS-07 muestra fecha de actualizaci\363n y compara el rango anterior con el actual.) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 456.0 Tm (Pendiente. Definir cu\341ndo se notifica un cambio y probar oportunidad y preferencias de) Tj ET
-BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 444.0 Tm (aviso.) Tj ET
-BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 422.0 Tm (Fuente) Tj ET
-BT /F1 8.5 Tf 0 g 1 0 0 1 52.0 404.0 Tm (Amershi, S. et al. \(2019\). \223Guidelines for Human-AI Interaction\224. Microsoft Research.) Tj ET
-BT /F1 8.5 Tf 0 g 1 0 0 1 52.0 393.0 Tm (https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/) Tj ET
-BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | P\341gina 5) Tj ET
+BT /F2 15.0 Tf 0 g 1 0 0 1 52.0 750.0 Tm (Human-AI Interaction Self-Audit: 18 Guidelines) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 731.0 Tm (Hito 2 | Figma design evidence) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 706.0 Tm (16. Convey the consequences of user actions) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 688.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 671.0 Tm (Evidence. CAS-02 clarifies that the range is not a confirmed date and shows urgent-care) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 658.0 Tm (guidance. CAS-05 asks people to confirm availability and coverage.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 641.0 Tm (Pending. Clarify consequences before optional alerts or decisions based on the range.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 619.0 Tm (17. Provide global controls) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 601.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 584.0 Tm (Evidence. CAS-07 presents the summary as off by default and offers a control to disable it.) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 571.0 Tm (CAS-09 shows the paused state.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 554.0 Tm (Pending. Test the control across all screens and define how associated data is managed.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 532.0 Tm (18. Notify users about changes) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 514.0 Tm (Status: Meets) Tj ET
+BT /F1 9.5 Tf 0 g 1 0 0 1 52.0 497.0 Tm (Evidence. CAS-07 shows the update date and compares the previous and current ranges.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 480.0 Tm (Pending. Define when a change is announced and test the timing and notification preferences.) Tj ET
+BT /F2 11.0 Tf 0 g 1 0 0 1 52.0 458.0 Tm (Source) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 52.0 440.0 Tm (Amershi, S. et al. \(2019\). \223Guidelines for Human-AI Interaction\224. Microsoft Research.) Tj ET
+BT /F1 8.5 Tf 0 g 1 0 0 1 52.0 429.0 Tm (https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/) Tj ET
+BT /F1 8.0 Tf 0 g 1 0 0 1 52.0 28.0 Tm (DIHC-P2 | Hito 2 | Page 5) Tj ET
 endstream
 endobj
 14 0 obj
@@ -182,17 +178,17 @@ xref
 0000000148 00000 n 
 0000000245 00000 n 
 0000000347 00000 n 
-0000004067 00000 n 
-0000004203 00000 n 
-0000006694 00000 n 
-0000006830 00000 n 
-0000008808 00000 n 
-0000008945 00000 n 
-0000010757 00000 n 
-0000010895 00000 n 
-0000013166 00000 n 
+0000003961 00000 n 
+0000004097 00000 n 
+0000006504 00000 n 
+0000006640 00000 n 
+0000008442 00000 n 
+0000008579 00000 n 
+0000010339 00000 n 
+0000010477 00000 n 
+0000012563 00000 n 
 trailer
 << /Size 15 /Root 1 0 R >>
 startxref
-13304
+12701
 %%EOF
