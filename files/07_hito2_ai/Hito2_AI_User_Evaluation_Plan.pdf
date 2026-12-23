@@ -1,0 +1,132 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4975 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (AI User Evaluation Plan) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Mi espera | Formative Wizard-of-Oz study | 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Purpose) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 674.8 Tm (Assess whether patients and caregivers can understand the proposed case-follow-up summary, distinguish an) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 663.1 Tm (aggregate waiting range from a personal prediction, and choose a safe next step when information is missing or) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 651.4 Tm (urgent. This evaluates the interaction and wording, not model accuracy or clinical outcomes.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 634.7 Tm (Required design changes before sessions) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 617.5 Tm (- Remove the current calculation that changes an 8-10 month general range into 2-4 months remaining for one case.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 606.3 Tm (Use an approved aggregate range with its source and date, and state that it is not an individual forecast or) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 595.1 Tm (confirmed surgery date.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 581.9 Tm (- Connect the CAS-10 feedback choices and show a confirmation, or exclude feedback submission from tasks and) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 570.7 Tm (record that the screen is a static concept.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 557.5 Tm (- Confirm the meaning of the hospital-reported ready status and keep the official next step visible.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 542.3 Tm (Participants and format) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 525.1 Tm (The formative target is six adults, ideally three people with a current or recent public-hospital surgical wait) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 513.4 Tm (and three family caregivers. Include variation in age and confidence using mobile services. This small purposive) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 501.7 Tm (sample is for finding problems, not statistical generalization. Recruit through an appropriate course/community) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 490.0 Tm (route, not from project case records.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 475.3 Tm (Run individual 25-35 minute sessions in Chilean Spanish using the Figma prototype. Obtain informed consent. Do) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 463.6 Tm (not ask for diagnosis, RUT, hospital record, or real case documents. Use participant codes. Record screen/audio) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 451.9 Tm (only with separate consent; otherwise take anonymized notes.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 435.2 Tm (Wizard-of-Oz setup) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 418.0 Tm (A facilitator follows a fixed response script and switches among prepared Figma states as if an AI summary had) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 406.3 Tm (answered. No model, live hospital connection, or real personal data is used. The facilitator must never invent a) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 394.6 Tm (number, reason for waiting, urgency, or clinical advice.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 379.9 Tm (Prepare four fictional cases with a recent approved aggregate range and clear source/date; no recent range;) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 368.2 Tm (conflicting or incomplete stage/referral fields; and a hospital-marked urgent status. Each response card lists) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 356.5 Tm (the allowed facts, visible screen, fallback, and hospital contact route.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 339.8 Tm (Participant tasks) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 322.6 Tm (- Find the current case stage and its latest hospital update. Explain what preparation action is available.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 309.4 Tm (- Review a general waiting range. Explain whether it is an appointment date, an individual countdown, or a) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 298.2 Tm (reference for the relevant service/stage. Identify the source and update date.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 285.0 Tm (- Open the missing/outdated-data scenario. Say what can and cannot be concluded, then find the official contact) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 273.8 Tm (route.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 260.6 Tm (- Open the urgent-status scenario. Identify who classified it and what the screen asks the person to do. Do not) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 249.4 Tm (ask the participant to diagnose symptoms.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 236.2 Tm (- If functional, pause or dismiss the optional summary and use feedback. If CAS-10 remains visual-only, do not) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 225.0 Tm (score a submission task.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | Evaluation plan) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4652 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (AI User Evaluation Plan \(continued\)) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Mi espera | Formative Wizard-of-Oz study | 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Session procedure) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 674.8 Tm (- First 3 minutes for consent, purpose, and a short prototype orientation.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 661.6 Tm (- Next 18-22 minutes for tasks in a counterbalanced order. Ask participants to think aloud, but do not teach them) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 650.4 Tm (where to tap or what the estimate means.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 637.2 Tm (- Final 5-8 minutes for a short debrief about trust, confusion, and wording that could change planning.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 622.0 Tm (Measures) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 604.8 Tm (For each task, record completion without help / with help / not completed, time, wrong turns, requests for help,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 593.1 Tm (and safety-critical misunderstandings. After each task, ask for ease and confidence on a 1-5 scale. Note whether) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 581.4 Tm (the participant can identify the source, date, uncertainty, and next action in their own words.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 564.7 Tm (Formative success criteria) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 547.5 Tm (- No participant treats the range as a confirmed surgery date or a guaranteed personal countdown. Any such) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 536.3 Tm (misunderstanding triggers a wording/design revision, regardless of the average score.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 523.1 Tm (- At least 5 of 6 identify the hospital/source and update date for a displayed range.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 509.9 Tm (- At least 5 of 6 explain that missing or outdated data means no reliable estimate, while the last official case) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 498.7 Tm (status remains separate.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 485.5 Tm (- At least 5 of 6 identify the hospital-reported urgent state and the official route shown on screen.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 472.3 Tm (- At least 5 of 6 find the optional summary control without facilitator help, if that control is in the) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 57.0 461.1 Tm (prototype.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 447.9 Tm (These are formative thresholds for the next design iteration. Six participants cannot establish clinical safety,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 436.2 Tm (subgroup fairness, or statistical performance.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 419.5 Tm (Analysis and outputs) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 402.3 Tm (Group observations by task and risk, including comprehension, source/date recognition, uncertainty, autonomy,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 390.6 Tm (and navigation. Separate observed behavior from interpretation. Record each issue, affected screen, severity,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 378.9 Tm (proposed change, and retest decision. Do not average away a critical misunderstanding.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 364.2 Tm (Produce anonymized session notes, a short findings table, changes made to Figma, and a retest note. Update the) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 352.5 Tm (AI Usage Log if any AI tool assists with analysis or drafting. No results are claimed until sessions are) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 340.8 Tm (actually run.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 324.1 Tm (Decision rule) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 306.9 Tm (Do not present the estimate flow as ready for users until the individual 2-4 month wording is removed, the) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 295.2 Tm (missing-data and urgent fallbacks are clear, and feedback behavior is represented truthfully. If any) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 283.5 Tm (safety-critical confusion appears, revise and retest before claiming the design is understood.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 266.8 Tm (Project sources) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 249.6 Tm (Hito2_02_Funcionalidad_IA.pdf; Hito2_03_Autoevaluacion_18_Guias.pdf; Hito2_Error_Uncertainty_Matrix.pdf;) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 237.9 Tm (Hito2_AI_Autonomy_Contract.pdf; UX2026 Figma pages 03B - Hito 2 - Case tracking evolution and 03 - Pantallas HD.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | Evaluation plan) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Title (AI User Evaluation Plan) /Producer (DIHC-P2 Hito 2) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000005352 00000 n 
+0000005488 00000 n 
+0000010191 00000 n 
+0000010327 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
+startxref
+10408
+%%EOF

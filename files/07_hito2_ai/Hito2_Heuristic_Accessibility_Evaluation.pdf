@@ -1,0 +1,177 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4734 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (Heuristic and Accessibility Review) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Mi espera | Design review of UX2026 and case-tracking evolution | 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Scope and method) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 674.8 Tm (The review covers the available high-fidelity mobile product screens for home, case status, preparation,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 663.1 Tm (requirements, sign-in and recovery, notices, contacts, help, and external communication, plus the Hito 2) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 651.4 Tm (case-tracking screens for the estimate, data factors, options, controls, correction, unavailable data, and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 639.7 Tm (feedback.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 625.0 Tm (The review applies Nielsen's ten usability heuristics and a visual accessibility checklist based on WCAG 2.2 AA.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 613.3 Tm (Evidence was taken from the UX2026 Figma pages, the 45-screen interface export, the prototype review record, and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 601.6 Tm (the Hito 2 AI proposal and self-audit.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 586.9 Tm (This is one evaluator's design review. It is not a user study or a WCAG conformance claim. Source-code) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 575.2 Tm (semantics, measured contrast, assistive-technology behavior, text resizing, and device-level touch targets were) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 563.5 Tm (not verified.) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 548.8 Tm (In this review, met means positive visible evidence; partial means the design has evidence but still has an) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 537.1 Tm (unresolved issue; not verified means a build, measurement, or assistive-technology check is needed.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 520.4 Tm (Overall result) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 503.2 Tm (The core product has a recognizable mobile structure, repeated navigation, visible hospital status labels, and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 491.5 Tm (useful error-recovery guidance. Four changes need attention before treating the AI flow as ready for evaluation) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 479.8 Tm (with users.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 465.1 Tm (Priority 1 - range wording and safety) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 452.3 Tm (The current estimate screen takes a general 8-10 month range, subtracts six months already waited, and says) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 441.0 Tm (that 2-4 months could remain. This reads as an individual prediction and conflicts with the proposal's) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 429.7 Tm (aggregate-data boundary. Remove the subtraction. Show the approved service/stage range, its hospital source and) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 418.4 Tm (update date, and state that it is not a personal forecast or confirmed date. CAS-02/CAS-06 and the Hito 2) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 407.1 Tm (estimate screen.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 391.8 Tm (Priority 2 - feedback control) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 379.0 Tm (The CAS-10 feedback screen shows selectable boxes and a Send feedback action, but the existing audit records) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 367.7 Tm (that selections are visual only and are not stored. Wire selection and a clear completion state in the) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 356.4 Tm (prototype, or exclude submission from the study tasks and describe the screen as a visual concept.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 341.1 Tm (Priority 3 - meaning of 'ready') Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 328.3 Tm (The notice screens identify a hospital-reported ready status but leave the exact next step open. Define what) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 317.0 Tm (the hospital means by ready and what the person should do. Keep the no-surgery-date qualification visible.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 301.7 Tm (Priority 4 - spacing and fixed navigation) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 288.9 Tm (In the HD export, some longer screens place final content and actions close to the fixed bottom navigation.) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 277.6 Tm (Check the case timeline, profile, and notice-channel screens with scrolling, add bottom safe-area space, and) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 266.3 Tm (ensure the final action can be seen without overlap.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | Design review) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4229 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (Heuristic and Accessibility Review \(continued\)) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Mi espera | Design review of UX2026 and case-tracking evolution | 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Classic usability heuristics) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 674.8 Tm (01. Visibility of system status - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 662.0 Tm (Hospital stage, update date, pending/confirmed states, and connection errors are visible. Put the estimate's) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 650.7 Tm (specific source and update date next to the range.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 637.4 Tm (02. Match with the real world - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 624.6 Tm (Most product copy uses plain Chilean Spanish and distinguishes hospital decisions from patient actions. Define) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 613.3 Tm (the institutional meaning of 'ready'; avoid turning an aggregate range into remaining months for one case.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 600.0 Tm (03. User control and freedom - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 587.2 Tm (Back, cancel, retry, and optional estimate controls support choice. CAS-10 currently implies feedback can be) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 575.9 Tm (submitted although its choices do not record a response.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 562.6 Tm (04. Consistency and standards - Mostly met) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 549.8 Tm (The HD product repeats its header, bottom navigation, teal actions, and status patterns. Keep the Hito 2) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 538.5 Tm (English presentation frames internally consistent and preserve Spanish as the intended Chilean service) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 527.2 Tm (language.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 513.9 Tm (05. Error prevention - Needs revision) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 501.1 Tm (Requirement screens explain that only the hospital confirms completion. The estimate's subtraction from elapsed) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 489.8 Tm (time risks an unsupported personal expectation and should be removed.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 476.5 Tm (06. Recognition rather than recall - Met in visible screens) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 463.7 Tm (Pending/confirmed tabs, labeled fields, and visible next steps reduce memory demands. Keep source, date, and) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 452.4 Tm (the meaning of each case status visible in context.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 439.1 Tm (07. Flexibility and efficiency - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 426.3 Tm (Primary actions lead to preparation, case details, or hospital guidance. Keep the estimate optional and make) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 415.0 Tm (pause/return controls easy to find.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 401.7 Tm (08. Aesthetic and minimalist design - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 388.9 Tm (Cards and headings provide a clear structure. Normalize vertical spacing and the position of final actions) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 377.6 Tm (above fixed navigation, especially on longer screens.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 364.3 Tm (09. Error recovery - Partial) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 351.5 Tm (Sign-in, token, phone, missing-data, and connection screens use explanatory text with correction or retry) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 340.2 Tm (actions. Separate scenario starts do not prove typed-input validation; test that behavior after implementation.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 326.9 Tm (10. Help and documentation - Met for administrative guidance) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 314.1 Tm (FAQ and hospital email provide administrative guidance and explain channel limits. Keep the boundary between) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 302.8 Tm (administrative guidance and clinical care prominent.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | Design review) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4326 >>
+stream
+BT /F2 16.0 Tf 0 g 1 0 0 1 52.0 748.0 Tm (Heuristic and Accessibility Review \(continued\)) Tj ET
+BT /F1 9.1 Tf 0 g 1 0 0 1 52.0 726.0 Tm (Hito 2 | Mi espera | Design review of UX2026 and case-tracking evolution | 23 Dec 2026) Tj ET
+0.65 w 52.0 712.0 m 560.0 712.0 l S
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 692.0 Tm (Accessibility review) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 674.8 Tm (Text and contrast - Not verified) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 662.0 Tm (Navy and teal text on light backgrounds appears readable in the exports, but no ratios were measured. Verify) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 650.7 Tm (WCAG 2.2 AA contrast before release: 4.5:1 for regular text and 3:1 for large text.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 637.4 Tm (Color and meaning - Positive evidence) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 624.6 Tm (Status and error states include words and icons in addition to color. Preserve those labels in every variant) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 613.3 Tm (and do not rely on color alone.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 600.0 Tm (Tap targets - Not verified) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 587.2 Tm (Measure header icons, profile/back controls, and each feedback checkbox in the actual build. WCAG 2.2 AA sets a) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 575.9 Tm (24 by 24 CSS pixel minimum target size, subject to defined exceptions.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 562.6 Tm (Scroll and text resizing - Needs verification) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 549.8 Tm (The exports are fixed-size frames. Verify that long content can scroll, the last action clears the bottom) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 538.5 Tm (navigation, and text can enlarge without clipping or losing controls.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 525.2 Tm (Keyboard, focus, and screen readers - Not verified) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 512.4 Tm (A Figma prototype cannot confirm semantic labels, focus order, or screen-reader announcements. Add and test) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 501.1 Tm (these in the implementation, including field errors and status updates.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 487.8 Tm (Errors and recovery - Positive design evidence) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 475.0 Tm (Error messages use text and offer correction or retry. In implementation, associate each message with its field) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 463.7 Tm (and move focus or announce the error when appropriate.) Tj ET
+BT /F2 9.2 Tf 0 g 1 0 0 1 52.0 450.4 Tm (Language - Follow-up needed) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 437.6 Tm (Use a consistent English version for the requested presentation frames and Spanish for the Chilean service) Tj ET
+BT /F1 8.9 Tf 0 g 1 0 0 1 62.0 426.3 Tm (version. Set the actual document language and check every translated status, error, and action.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 411.0 Tm (Before sign-off) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 393.8 Tm (Correct the aggregate-range copy, define 'ready', and make feedback behavior truthful. Then recheck spacing and) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 382.1 Tm (scroll. Once an implementation exists, measure contrast and target size and test keyboard/screen-reader) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 370.4 Tm (behavior. User testing is still required to establish comprehension.) Tj ET
+BT /F2 10.6 Tf 0 g 1 0 0 1 52.0 353.7 Tm (Sources) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 336.5 Tm (Nielsen Norman Group, 10 Usability Heuristics for User Interface Design,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 324.8 Tm (https://www.nngroup.com/articles/ten-usability-heuristics/) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 310.1 Tm (W3C, Web Content Accessibility Guidelines \(WCAG\) 2.2, https://www.w3.org/TR/WCAG22/) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 295.4 Tm (Project evidence includes UX2026_HD_Interfaces_45screens.pdf, UX2026_Prototype_Review.pdf,) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 283.7 Tm (Hito2_02_Funcionalidad_IA.pdf, Hito2_03_Autoevaluacion_18_Guias.pdf, and UX2026 Figma pages 03 - Pantallas HD) Tj ET
+BT /F1 9.0 Tf 0 g 1 0 0 1 52.0 272.0 Tm (and 03B - Hito 2 - Case tracking evolution.) Tj ET
+0.40 w 52.0 42.0 m 560.0 42.0 l S
+BT /F1 7.4 Tf 0 g 1 0 0 1 52.0 27.0 Tm (DIHC-P2 | Hito 2 | Design review) Tj ET
+BT /F1 7.4 Tf 0 g 1 0 0 1 516.0 27.0 Tm (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Title (Heuristic and Accessibility Review) /Producer (DIHC-P2 Hito 2) >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000005118 00000 n 
+0000005254 00000 n 
+0000009534 00000 n 
+0000009670 00000 n 
+0000014047 00000 n 
+0000014184 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R /Info 11 0 R >>
+startxref
+14277
+%%EOF
