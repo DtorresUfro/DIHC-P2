@@ -109,3 +109,9 @@ The evolution from paper sketches through the monochrome wireframes to the curre
 
 The audit reflects the current Figma design. Validation with hospital data and representative users remains pending.
 
+
+
+### Additional Hito 2 documents
+
+- [AI error and uncertainty matrix (English PDF)](files/07_hito2_ai/Hito2_Error_Uncertainty_Matrix.pdf)
+- [AI autonomy contract (English PDF)](files/07_hito2_ai/Hito2_AI_Autonomy_Contract.pdf)
