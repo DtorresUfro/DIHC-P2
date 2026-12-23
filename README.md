@@ -115,3 +115,5 @@ The audit reflects the current Figma design. Validation with hospital data and r
 
 - [AI error and uncertainty matrix (English PDF)](files/07_hito2_ai/Hito2_Error_Uncertainty_Matrix.pdf)
 - [AI autonomy contract (English PDF)](files/07_hito2_ai/Hito2_AI_Autonomy_Contract.pdf)
+- [Heuristic and accessibility review (English PDF)](files/07_hito2_ai/Hito2_Heuristic_Accessibility_Evaluation.pdf)
+- [AI user evaluation plan (English PDF)](files/07_hito2_ai/Hito2_AI_User_Evaluation_Plan.pdf)
